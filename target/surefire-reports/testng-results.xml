@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-09T03:06:02 EDT" name="Surefire suite" finished-at="2026-06-09T03:06:06 EDT" duration-ms="4212">
+    <groups>
+    </groups>
+    <test started-at="2026-06-09T03:06:02 EDT" name="Surefire test" finished-at="2026-06-09T03:06:06 EDT" duration-ms="4212">
+      <class name="com.example.BasicsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.BasicsTest@71a794e5]" started-at="2026-06-09T03:06:02 EDT" name="setup" finished-at="2026-06-09T03:06:02 EDT" duration-ms="544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addPlace()[pri:0, instance:com.example.BasicsTest@71a794e5]" started-at="2026-06-09T03:06:02 EDT" name="addPlace" description="Add a new place and verify status code 200" finished-at="2026-06-09T03:06:06 EDT" duration-ms="3630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addPlace -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.example.BasicsTest@71a794e5]" started-at="2026-06-09T03:06:06 EDT" name="teardown" finished-at="2026-06-09T03:06:06 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.example.BasicsTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
